@@ -12,3 +12,5 @@ This app seeks to provide a listing of countries with quick facts:
 - literacy rate
 - GDP (or some type of other 
 
+Current, very simple version of app is here:  https://pure-ridge-9038.herokuapp.com/countries?sort_by=population
+
