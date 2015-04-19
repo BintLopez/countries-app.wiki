@@ -12,7 +12,9 @@
    
 ##Visa requirements
    
-##Passport strength (ie countries can travel to w/o visa)
+##Passport strength
+_ie countries can travel to w/o visa_
+- http://www.passportindex.org/
    
 ##Languages spoken
    
